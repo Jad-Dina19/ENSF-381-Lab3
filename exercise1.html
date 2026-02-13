@@ -8,7 +8,95 @@
 <body>
 <h1>JavaScript Lab Exercise 1</h1>
 <script>
-// Write your JavaScript code here
+    //Exercise 1A
+    //1
+    var x = 1;
+    let y = 1;
+    const z = 1;
+    //2
+    y = 2;
+    console.log(y);
+    //3 and 4
+    try{
+         z = 3;
+    }
+    catch(SyntaxError){
+        console.log("Error: cnanot reassign const");
+    }
+
+    //Exercise 1B
+
+    //1
+    let string1 = "Hello, World!";
+    let string2 = "JavaScript is fun!";
+
+    //2
+    console.log(string1.length);
+
+    //3
+    console.log(string1 + string2);
+
+    //4
+    let string3 = string2.replace("fun", "awesome");
+    console.log(string3);
+
+    //Exercise 1C
+    
+    //1
+    let name = "Alice";
+    let age = 25;
+    //2
+    let template = `My name is ${name} and I am ${age} years old`;
+    //3
+    console.log(template);
+
+    //Exercise 1D
+    
+    //1
+    const students = ["Alice", "Tom", "Charlie"]
+    const ages = [19, 21, 20]
+    //2
+    for(let i = 0; i < students.length; i++){
+        //3
+        let studentInfo = `My name is ${students[i]} and I am ${ages[i]} years old`;
+        console.log(studentInfo)
+    }
+
+    //Exercise 1E
+
+    //1
+    const d = new Date();
+
+    //2
+    console.log(d.toLocaleDateString('en-CA'));
+    console.log(d.toLocaleDateString('en-US'));
+
+    //3
+    let year = d.getFullYear();
+    console.log(year);
+
+    let month = d.getMonth();
+    console.log(month);
+
+    let day = d.toLocaleDateString('en-CA', {weekday: "long"});
+    console.log(day)
+
+    //4
+    if(month == 11 || month == 0 || month == 1){
+        console.log("Winter")
+    }
+    else if(month == 2 || month == 3|| month == 4){
+        console.log("Spring")
+    }
+    else if(month == 5 || month == 6 || month == 7){
+        console.log("Summer")
+    }
+    else{
+        console.log("Fall")
+    }
+
+
+
 </script>
 </body>
 </html>

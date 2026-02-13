@@ -1,0 +1,73 @@
+<!DOCTYPE html> <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Lab3 -- Exercise 2</title>
+</head>
+<body>
+    <h1>JavaScript Lab Exercise 2</h1> 
+    <script>
+    // Write your JavaScript code here
+
+    /*
+    function add(a, b) {
+        return a + b;
+    }
+
+    function subtract(a, b) {
+        return a - b;
+    }
+        */
+
+
+    /*
+    function add(a, b = 5) {
+        return a + b;
+    }
+
+    function subtract(a, b = 5) {
+        return a - b;
+    }
+    */
+
+
+    const add = (a, b = 5) => a + b;
+    const subtract = (a, b = 5) => a - b;
+
+
+    const multiply = (a, b) => a * b;
+
+    const divide = (a, b) => {
+        if (b == 0) {
+            console.error("Error, division by zero.");
+            return; 
+        }
+        return a / b;
+    };
+
+
+    console.log("Add:", add(10));           
+    console.log("Subtract:", subtract(10)); 
+    console.log("Multiply:", multiply(4, 3)); 
+    console.log("Divide:", divide(10, 2));   
+    divide(10, 0);                          
+
+        
+    const calculator = (num1, num2, operation) => {
+        return operation(num1, num2);
+    };
+
+    
+    const resultAdd = calculator(10, 5, add);
+    console.log("Add Result:", resultAdd); 
+
+    
+    const resultDivide = calculator(10, 2, divide);
+    console.log("Divide Result:", resultDivide); 
+
+
+
+    </script>
+
+</body>
+</html>

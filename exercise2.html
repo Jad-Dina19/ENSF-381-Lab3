@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab3 -- Exercise 1</title>
+</head>
+<body>
+<h1>JavaScript Lab Exercise 2</h1>
+<script>
+// Write your JavaScript code here
+//Exercise 2A
+
+// //1
+// function add (a, b){
+//     return a + b;
+// }
+
+// //2
+// function subtract(a, b){
+//     return a - b;
+// }
+
+// //3
+//console.log(add(3, 5))
+//console.log(subtract(3, 2))
+
+//Exercise 2B
+//2
+// function add (a, b = 5){
+//      return a + b;
+// }
+
+// //3
+// function subtract(a, b = 5){
+//     return a - b;
+// }
+
+// //4
+//console.log(add(3))
+//console.log(subtract(3))
+
+
+//Exercise 2C
+let add = (a, b) => {
+    return a + b;
+}
+
+let subtract = (a, b) => {
+    return a - b;
+}
+
+let multiply = (a, b) => {
+    return a * b;
+}
+
+let divide = (a, b) => {
+    
+    if(b == 0){
+        console.log("the divisor is 0");
+    }
+
+    return a/b; 
+}
+
+console.log(add(1, 5))
+console.log(subtract(5, 1))
+console.log(multiply(1, 5))
+console.log(divide(6, 2))
+
+//Exercise 2D
+
+//1
+function calculator(num1, num2 , operation){
+    //2
+    return operation(num1, num2)
+}
+
+//3
+console.log(calculator(1, 5, add));
+console.log(calculator(1, 5, divide));
+
+</script>
+</body>
+</html>
